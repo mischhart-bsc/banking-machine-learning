@@ -1,0 +1,8 @@
+# Raw data (PKDD'99 CSVs, see README for how to obtain them)
+*.csv
+
+# Created automatically by CatBoost during training
+catboost_info/
+
+# Jupyter autosave
+.ipynb_checkpoints/
