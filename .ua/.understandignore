@@ -9,9 +9,9 @@
 
 # --- From .gitignore (uncomment to exclude) ---
 
-# *.csv
-# catboost_info/
-# .ipynb_checkpoints/
+*.csv
+catboost_info/
+.ipynb_checkpoints/
 
 # --- Test file patterns (uncomment to exclude) ---
 

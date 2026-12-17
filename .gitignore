@@ -4,5 +4,8 @@
 # Created automatically by CatBoost during training
 catboost_info/
 
+# Understand-anything plugin
+.ua/
+
 # Jupyter autosave
 .ipynb_checkpoints/
